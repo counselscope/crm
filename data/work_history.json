@@ -14982,5 +14982,26 @@
         "action_type": "Failed Operation",
         "details": "GET /api/submit-lead returned HTTP 405.",
         "related_record_id": null
+    },
+    {
+        "id": "6aedbb7833b944d096cbd0e4bfa66aec",
+        "activity_id": "6aedbb7833b944d096cbd0e4bfa66aec",
+        "username": "Anonymous",
+        "user_id": "Anonymous",
+        "role": "Unknown",
+        "account_role": "Unknown",
+        "date": "2026-11-29",
+        "time": "06:02:31 PM",
+        "timestamp": 1795975351.819715,
+        "ip_address": "223.181.54.126",
+        "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Android",
+        "location": "Unknown",
+        "module": "unknown",
+        "action": "GET",
+        "action_type": "Failed Operation",
+        "details": "GET /favicon.ico returned HTTP 404.",
+        "related_record_id": null
     }
 ]
