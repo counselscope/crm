@@ -479,8 +479,8 @@
         "login_time": "01 Dec 2026, 12:10 PM",
         "login_timestamp": 1796127003.995924,
         "logout_date": "2026-12-01",
-        "logout_time": "01 Dec 2026, 12:24 PM",
-        "logout_timestamp": 1796127852.962499,
+        "logout_time": "01 Dec 2026, 12:25 PM",
+        "logout_timestamp": 1796127906.022529,
         "location": "Unknown",
         "status": "Logged Out",
         "session_info": "Session ID: 8186065231155234070"
@@ -489,18 +489,18 @@
         "id": 28,
         "username": "admin",
         "role": "Admin",
-        "ip_address": "223.191.95.24",
-        "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
-        "browser": "Google Chrome (156.0.0.0)",
-        "os": "Android",
+        "ip_address": "103.101.112.83",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Linux",
         "login_date": "2026-12-01",
-        "login_time": "01 Dec 2026, 12:24 PM",
-        "login_timestamp": 1796127852.962499,
+        "login_time": "01 Dec 2026, 12:25 PM",
+        "login_timestamp": 1796127906.022529,
         "logout_date": "N/A",
         "logout_time": "N/A",
         "logout_timestamp": null,
         "location": "Unknown",
         "status": "Active",
-        "session_info": "Session ID: 2655985841280061040"
+        "session_info": "Session ID: 774050575309853256"
     }
 ]
