@@ -16515,5 +16515,26 @@
         "action_type": "Request Activity",
         "details": "GET /api/work-history-users returned HTTP 200.",
         "related_record_id": null
+    },
+    {
+        "id": "d5bf66b16b994fcebd4090901ce802ce",
+        "activity_id": "d5bf66b16b994fcebd4090901ce802ce",
+        "username": "Anonymous",
+        "user_id": "Anonymous",
+        "role": "Unknown",
+        "account_role": "Unknown",
+        "date": "2026-12-01",
+        "time": "12:10:02 PM",
+        "timestamp": 1796127002.372663,
+        "ip_address": "223.191.95.24",
+        "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+        "browser": "Google Chrome (156.0.0.0)",
+        "os": "Android",
+        "location": "Unknown",
+        "module": "unknown",
+        "action": "GET",
+        "action_type": "Failed Operation",
+        "details": "GET /favicon.ico returned HTTP 404.",
+        "related_record_id": null
     }
 ]
