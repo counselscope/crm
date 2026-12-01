@@ -19182,5 +19182,26 @@
         "action_type": "Module Access",
         "details": "Opened leads module.",
         "related_record_id": null
+    },
+    {
+        "id": "b208c50fc116420bb31ac0619e46b11d",
+        "activity_id": "b208c50fc116420bb31ac0619e46b11d",
+        "username": "admin",
+        "user_id": "admin",
+        "role": "Admin",
+        "account_role": "Admin",
+        "date": "2026-12-01",
+        "time": "12:30:16 PM",
+        "timestamp": 1796128216.013468,
+        "ip_address": "103.101.112.83",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Linux",
+        "location": "Unknown",
+        "module": "dashboard",
+        "action": "Open Tab",
+        "action_type": "Module Access",
+        "details": "Opened dashboard module.",
+        "related_record_id": null
     }
 ]
