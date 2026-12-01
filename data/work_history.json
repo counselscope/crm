@@ -21177,5 +21177,26 @@
         "action_type": "Request Activity",
         "details": "GET /api/lead-management/stats returned HTTP 200.",
         "related_record_id": null
+    },
+    {
+        "id": "70b68cd7f8d140108561fa6da24c095d",
+        "activity_id": "70b68cd7f8d140108561fa6da24c095d",
+        "username": "admin",
+        "user_id": "admin",
+        "role": "Admin",
+        "account_role": "Admin",
+        "date": "2026-12-01",
+        "time": "12:47:18 PM",
+        "timestamp": 1796129238.959285,
+        "ip_address": "106.192.195.13",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Windows",
+        "location": "Unknown",
+        "module": "export_lead_performance_pdf",
+        "action": "GET",
+        "action_type": "Request Activity",
+        "details": "GET /api/lead-management/performance.pdf returned HTTP 200.",
+        "related_record_id": null
     }
 ]
