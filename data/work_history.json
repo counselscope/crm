@@ -18237,5 +18237,26 @@
         "action_type": "Module Access",
         "details": "Opened trash module.",
         "related_record_id": null
+    },
+    {
+        "id": "dad1f510d1174ee99a76453ab775b28e",
+        "activity_id": "dad1f510d1174ee99a76453ab775b28e",
+        "username": "admin",
+        "user_id": "admin",
+        "role": "Admin",
+        "account_role": "Admin",
+        "date": "2026-12-01",
+        "time": "12:25:49 PM",
+        "timestamp": 1796127949.892984,
+        "ip_address": "103.101.112.83",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Linux",
+        "location": "Unknown",
+        "module": "Lead",
+        "action": "Lead Deleted",
+        "action_type": "Lead Deleted",
+        "details": "Moved lead #1 (Nobita) to trash",
+        "related_record_id": null
     }
 ]
