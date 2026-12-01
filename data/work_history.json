@@ -15738,5 +15738,26 @@
         "action_type": "Module Access",
         "details": "Opened students module.",
         "related_record_id": null
+    },
+    {
+        "id": "ed552c22ef8a4f3eb7d8cef4def255fd",
+        "activity_id": "ed552c22ef8a4f3eb7d8cef4def255fd",
+        "username": "admin",
+        "user_id": "admin",
+        "role": "Admin",
+        "account_role": "Admin",
+        "date": "2026-12-01",
+        "time": "12:08:15 PM",
+        "timestamp": 1796126895.136726,
+        "ip_address": "103.101.112.83",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "browser": "Google Chrome (158.0.0.0)",
+        "os": "Linux",
+        "location": "Unknown",
+        "module": "colleges",
+        "action": "Open Tab",
+        "action_type": "Module Access",
+        "details": "Opened colleges module.",
+        "related_record_id": null
     }
 ]
