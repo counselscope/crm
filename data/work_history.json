@@ -23109,5 +23109,26 @@
         "action_type": "Request Activity",
         "details": "GET /api/lead-management/stats returned HTTP 200.",
         "related_record_id": null
+    },
+    {
+        "id": "a4e507004c3c4c34be1947d590c33d94",
+        "activity_id": "a4e507004c3c4c34be1947d590c33d94",
+        "username": "Anonymous",
+        "user_id": "Anonymous",
+        "role": "Unknown",
+        "account_role": "Unknown",
+        "date": "2026-12-05",
+        "time": "08:19:15 PM",
+        "timestamp": 1796501955.900429,
+        "ip_address": "43.157.170.126",
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+        "browser": "Apple Safari (13.0.3)",
+        "os": "macOS",
+        "location": "Unknown",
+        "module": "unknown",
+        "action": "GET",
+        "action_type": "Failed Operation",
+        "details": "GET /api/submit-lead returned HTTP 405.",
+        "related_record_id": null
     }
 ]
