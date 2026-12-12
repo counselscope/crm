@@ -23130,5 +23130,26 @@
         "action_type": "Failed Operation",
         "details": "GET /api/submit-lead returned HTTP 405.",
         "related_record_id": null
+    },
+    {
+        "id": "d37ffc3650db40e4a0b8c60e498264ed",
+        "activity_id": "d37ffc3650db40e4a0b8c60e498264ed",
+        "username": "Anonymous",
+        "user_id": "Anonymous",
+        "role": "Unknown",
+        "account_role": "Unknown",
+        "date": "2026-12-12",
+        "time": "05:28:26 PM",
+        "timestamp": 1797096506.449394,
+        "ip_address": "49.51.73.183",
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+        "browser": "Apple Safari (13.0.3)",
+        "os": "macOS",
+        "location": "Unknown",
+        "module": "unknown",
+        "action": "GET",
+        "action_type": "Failed Operation",
+        "details": "GET /api/submit-lead returned HTTP 405.",
+        "related_record_id": null
     }
 ]
